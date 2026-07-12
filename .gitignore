@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+**/.env
+.env.*
+
+# Generated repos
+repos/
+backend/repos/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
+coverage/
