@@ -1,0 +1,126 @@
+/* ========== Layout ========== */
+
+.layout {
+    min-height: 100vh;
+    background: var(--primary-bg);
+}
+
+.layout-body {
+    display: flex;
+    height: calc(100vh - 70px);
+}
+
+/* ========== Navbar ========== */
+
+.navbar {
+    height: 70px;
+    background: var(--secondary-bg);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    color: var(--text);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ========== Search ========== */
+
+.search-box {
+    width: 420px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background: var(--primary-bg);
+
+    padding: 10px 15px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+}
+
+.search-box input {
+    flex: 1;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: var(--text);
+}
+
+/* ========== Navbar Icons ========== */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-icon {
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--text-light);
+
+    transition: .2s;
+}
+
+.nav-icon:hover {
+    color: white;
+}
+
+/* ========== Sidebar ========== */
+
+.sidebar {
+    width: 250px;
+
+    background: var(--secondary-bg);
+
+    border-right: 1px solid var(--border);
+
+    display: flex;
+    flex-direction: column;
+
+    padding-top: 30px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 25px;
+
+    color: var(--text-light);
+
+    transition: .2s;
+}
+
+.sidebar a:hover {
+    background: #21262d;
+    color: white;
+}
+
+.sidebar .active {
+    background: #21262d;
+    color: white;
+
+    border-left: 4px solid var(--link);
+}
+
+/* ========== Content ========== */
+
+.layout-content {
+    flex: 1;
+    padding: 30px;
+}

@@ -1,0 +1,212 @@
+/* ===========================
+   AUTH LAYOUT
+=========================== */
+
+.auth-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--primary-bg);
+
+    padding:20px;
+}
+
+
+/* ===========================
+   AUTH CARD
+=========================== */
+
+.auth-card{
+
+    width:100%;
+    max-width:420px;
+
+    background:var(--secondary-bg);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius);
+
+    padding:40px 35px;
+}
+
+
+/* ===========================
+   TITLE
+=========================== */
+
+.auth-title{
+
+    text-align:center;
+
+    font-size:2rem;
+
+    margin-bottom:30px;
+
+    color:var(--text);
+}
+
+
+/* ===========================
+   FORM
+=========================== */
+
+.auth-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+
+/* ===========================
+   INPUT GROUP
+=========================== */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+}
+
+.input-group label{
+
+    color:var(--text);
+
+    font-size:14px;
+
+    font-weight:500;
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:12px 14px;
+
+    background:var(--primary-bg);
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    color:var(--text);
+
+    font-size:15px;
+
+    transition:var(--transition);
+
+    outline:none;
+}
+
+.input-group input::placeholder{
+
+    color:var(--text-light);
+}
+
+.input-group input:focus{
+
+    border-color:var(--link);
+}
+
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.auth-btn{
+
+    margin-top:10px;
+
+    padding:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:var(--transition);
+}
+
+.auth-btn:hover{
+
+    background:var(--primary-hover);
+}
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.auth-footer{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:var(--text-light);
+
+    font-size:14px;
+}
+
+.auth-footer a{
+
+    color:var(--link);
+
+    font-weight:600;
+}
+
+.auth-footer a:hover{
+
+    text-decoration:underline;
+}
+
+
+/* ===========================
+   ERROR MESSAGE
+=========================== */
+
+.auth-error{
+
+    color:var(--danger);
+
+    font-size:14px;
+
+    text-align:center;
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:480px){
+
+    .auth-card{
+
+        padding:30px 25px;
+    }
+
+    .auth-title{
+
+        font-size:1.7rem;
+    }
+}

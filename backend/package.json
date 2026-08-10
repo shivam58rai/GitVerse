@@ -1,4 +1,13 @@
 {
+
+   "name": "backend",
+  "version": "1.0.0",
+
+  "bin": {
+    "gitverse": "./cli/gitverse.js"
+  },
+
+  
   "dependencies": {
     "aws-sdk": "^2.1693.0",
     "bcryptjs": "^3.0.3",
